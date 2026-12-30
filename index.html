@@ -1,583 +1,267 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-
-<!-- === Header Starts === -->
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Yang Liu's homepage.">
-  <meta name="keywords" content="Yang Liu, Zhaoxiang Zhang,
-                                 UESTC, CASIA,
-                                 Deep Learning, Computer Vision,
-                                 Autonomous Driving, 3DGS, 3D Gaussian Splatting, NeRF, Neural Radiance Field, Large-Scale Scene Reconstruction">
-  <meta name="author" content="Yang Liu">
-
-  <title>Yang Liu</title>
-
-  <link rel="stylesheet" type="text/css" href="assets/font-awesome-4.7.0/css/font-awesome.min.css">
-  <link rel="stylesheet" type="text/css" href="assets/academicons-1.8.6/css/academicons.min.css">
-  <!-- <link rel="stylesheet" type="text/css" href="assets/bootstrap-4.3.1-dist/css/bootstrap.min.css"> -->
-  <link rel="stylesheet" type="text/css" href="assets/style.css">
-  <link rel="icon" type="image/png" href="assets/figures/icon.png">
-  <link rel="apple-touch-icon" type="image/png" href="assets/figures/large-icon.png">
+  <title>Yang Liu — 3D Vision &amp; World Models</title>
+  <meta name="description" content="Yang Liu, Ph.D. student at CASIA. Research on streaming 3D reconstruction, neural rendering and world models.">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
 </head>
-<!-- === Header Ends === -->
-
-
-<body data-new-gr-c-s-check-loaded="14.1014.0" data-gr-ext-installed="">
-
-<style>
-a{text-decoration:none;}
-a:link {color:#0066ff;}
-a:visited {color:#0066ff;}
-a:hover {color:#00ccff;}
-a:active {color:#0066ff;}
-/* Experiences table vertical alignment */
-ul.experiences-table table td {
-  vertical-align: top;
-}
-</style>
-
-<!-- === Homepage Starts === -->
-<table width="980px" align="center" border="0">
-<tbody>
-<tr>
-
-
-<td></td>  <!-- Leave one column blank on the left. -->
-<td valign="top">
-
-
-<!-- === Avatar Starts === -->
-<br>
-<table style="font-size: 12pt;" width="100%" border="0">
-<tbody>
-  <tr>
-    <td width="30%">
-      <img width="250" src="./figures/me.jpg">
-    </td>
-
-    <td>
-      <div class="col-xs-12 col-sm-8">
-        <h1>
-          <strong>Yang Liu</strong><br>
-          </h1>
-            <p>
-              Institute of Automation, Chinese Academy of Sciences<br>
-              Beijing, 100190, P.R.China
-            </p>
-
-            <p>Email: <code>liuyang2022[at]ia.ac.cn</code></p>
-
-            <p>
-                  [<a href="https://github.com/DekuLiuTesla" target="_blank">Github</a>]
-                  [<a href="https://scholar.google.com/citations?user=atD1_iMAAAAJ&hl=en" target="_blank">Google Scholar</a>]
-            </p>
+<body id="top">
+<header>
+  <a class="brand" href="#top"><img src="mark.svg" width="36" height="36" alt="">Yang Liu</a>
+  <nav aria-label="Main"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a></nav>
+</header>
+<main>
+  <section class="intro" aria-label="About Yang Liu">
+    <div class="identity">
+      <h1>Yang Liu</h1>
+      <p class="role">Ph.D. Student · <a href="http://english.ia.cas.cn/">CASIA</a></p>
+    </div>
+    <div class="bio">
+      <p>My Ph.D. advisor is Prof. <a href="https://zhaoxiangzhang.net/">Zhaoxiang Zhang</a> at the Institute of Automation, Chinese Academy of Sciences, in Beijing.</p>
+      <p>I study how machines can <strong>reconstruct, render and simulate 3D worlds</strong> from images and video. My research spans 3D foundation models, large-scale reconstruction and neural rendering.</p>
+      <p>I was a research intern at <a href="https://hunyuan.tencent.com/">Tencent Hunyuan</a> through <strong>Tencent Project Up (青云计划)</strong>. I previously interned at TuSimple.</p>
+      <p class="status">I expect to graduate in 2027 and am open to industry research positions.</p>
+      <div class="contact">
+        <a href="mailto:liuyang2022@ia.ac.cn"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+        <a href="https://scholar.google.com/citations?user=atD1_iMAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24"><path d="m1 9 11-6 11 6-11 6zM5 12v6q7 5 14 0v-6M22 10v7"/></svg>Google Scholar</a>
+        <a href="https://github.com/DekuLiuTesla"><svg viewBox="0 0 24 24"><path d="M8 22v-4c-5 1-4-3-7-3m15 7v-4q0-2-1-2c5-1 7-3 7-7q0-2-2-4l-.1-4-5 2q-3-1-6 0L4 1v4Q2 7 2 9q0 6 7 7-1 0-1 2"/></svg>GitHub</a>
+        <details><summary>WeChat</summary><code>ly1369939686</code></details>
       </div>
-    </td>
-  </tr>
-</tbody>
-</table>
-<!-- === Avatar Ends === -->
-
-
-<!-- === Biography Starts === -->
-<br>
-<h2>Biography</h2>
-<p style="font-size: 12pt; text-align: justify;">
-  <p>
-  Yang Liu is currently a fourth year Ph.D. student at
-  <a href="http://cripac.ia.ac.cn/en/EN/volumn/home.shtml" target="_blank">the Center for Research on Intelligent Perception and Computing</a>,
-  <a href="http://mais.ia.ac.cn/" target="_blank">State Key Laboratory of Multimodal Artificial Intelligence Systems</a>,
-  <a href="http://english.ia.cas.cn/" target="_blank">Institute of Automation</a>,
-  <a href="https://english.cas.cn/" target="_blank">Chinese Academy of Sciences</a>,
-  under the supervision of Prof.
-  <a href="https://zhaoxiangzhang.net/" target="_blank">Zhaoxiang Zhang</a>.
-    
-  Before that, he got his Bachelor's degree in from
-  <a href="https://www.yingcai.uestc.edu.cn/" target="_blank">Yingcai Honors College</a> (Elite program of UESTC, top 109 students selected from 5000 freshmen),
-  <a href="https://en.uestc.edu.cn/" target="_blank">University of Electronic Science and Technology of China (UESTC)</a> at June 2022.
-  </p>
-
-  <p>
-  His research focuses on computer vision and pattern recognition,
-  particularly on the following topics:
-  <ul>
-    <li>Feedforward 3D Foundation Model</li>
-    <li>Large-Scale 3D Reconstruction</li>
-    <li>Physically-realistic Embodied Agent Simulation</li>
-  </ul>
-  </p>
-
-  <p>
-    <b>He anticipates graduating in 2027 for industrial research positions!</b> If you're interested, please feel free to reach out via email or WeChat (ly1369939686).
-  </p>
-</p>
-<!-- === Biography Ends === -->
-
-
-<!-- === News Starts === -->
-<br>
-<h2>News</h2>
-<ul style="font-size: 12pt; text-align: justify;">
-<table>
-<tbody>
-  <tr>
-    <td width="30%">
-      <code>11/2025</code>
-    </td>
-    <td>
-      Honored with <strong>China National Scholarship</strong>!
-    </td>
-  </tr>
-
-  <tr>
-    <td width="30%">
-      <code>09/2025</code>
-    </td>
-    <td>
-      One paper is accepted by <strong>NeurIPS 2025</strong>!
-    </td>
-  </tr>
-
-  <tr>
-    <td width="30%">
-      <code>06/2025</code>
-    </td>
-    <td>
-      One paper is accepted by <strong>ICCV 2025</strong>!
-    </td>
-  </tr>
-
-  <tr>
-    <td width="30%">
-      <code>01/2025</code>
-    </td>
-    <td>
-      One paper is accepted by <strong>ICLR 2025</strong>!
-    </td>
-  </tr>
-
-  <tr>
-    <td width="30%">
-      <code>06/2024</code>
-    </td>
-    <td>
-      One paper is accepted by <strong>ECCV 2024</strong>!
-    </td>
-  </tr>
-
-  <tr>
-    <td width="30%">
-      <code>04/2024</code>
-    </td>
-    <td>
-      One paper is accepted by <strong>TPAMI</strong>!
-    </td>
-  </tr>
-
-  <tr>
-    <td width="30%">
-      <code>09/2023</code>
-    </td>
-    <td>
-      One paper is accepted by <strong>NeurIPS 2023</strong>!
-    </td>
-  </tr>
-
-
-</tbody>
-</table>
-
-</ul>
-<!-- === News Ends === -->
-
-
-<!-- === Publication Starts === -->
-<br>
-<h2> Publications </h2>
-<table cellspacing="17">
-<tbody>
-  <tr>
-    <td width="25%">
-      <img style="width: 100%; max-height: 150px; object-fit: cover;" src="./figures/projects/hyworld-2.0.png">
-    </td>
-    <td>
-      <strong>HY-World 2.0: A Multi-Modal World Model for Reconstructing, Generating, and Simulating 3D Worlds</strong>
-
-      <br><small>
-      <strong>Core Contributor</strong> <font color="#7F7F7F">of HY-World team</font>
-
-      <br>
-      [<a href="https://arxiv.org/pdf/2604.14268" target="_blank">Paper</a>]
-      [<a href="https://github.com/Tencent-Hunyuan/HY-World-2.0" target="_blank">Code</a>]
-      [<a href="https://3d-models.hunyuan.tencent.com/world/" target="_blank">Project Page</a>]
-      </small>
-
-    </td>
-  </tr>
-
-  <tr>
-    <td width="25%">
-      <img style="width: 100%; max-height: 150px; object-fit: cover;" src="./figures/projects/vggt_x.png">
-    </td>
-    <td>
-      <strong>VGGT-X: When VGGT Meets Dense Novel View Synthesis</strong>
-
-      <br><small>
-      <strong>Yang Liu</strong>,
-      <a href="https://luckydc.github.io/" target="_blank"><font color="#7F7F7F">Chuanchen Luo,</font></a>
-      <font color="#7F7F7F">Zimo Tang,</font></a>
-      <a href="https://jrpeng.github.io/" target="_blank"><font color="#7F7F7F">Junran Peng,</font></a>
-      <a href="https://zhaoxiangzhang.net/" target="_blank"><font color="#7F7F7F">Zhaoxiang Zhang</font></a>
-
-      <br>
-      [<a href="https://arxiv.org/abs/2509.25191" target="_blank">Paper</a>]
-      [<a href="https://github.com/Linketic/VGGT-X" target="_blank">Code</a>]
-      [<a href="https://dekuliutesla.github.io/vggt-x.github.io/" target="_blank">Project Page</a>]
-      </small>
-
-    </td>
-  </tr>
-
-  <tr>
-    <td width="25%">
-      <img style="width: 100%; max-height: 150px; object-fit: cover;" src="./figures/projects/tclight.png">
-    </td>
-    <td>
-      <strong>TC-Light: Temporally Coherent Generative Rendering for Realistic World Transfer</strong>
-
-      <br><small>
-      <strong>Yang Liu</strong>,
-      <a href="https://luckydc.github.io/" target="_blank"><font color="#7F7F7F">Chuanchen Luo,</font></a>
-      <font color="#7F7F7F">Zimo Tang,</font></a>
-      <a href="https://scholar.google.com/citations?hl=en&user=drB75dwAAAAJ" target="_blank"><font color="#7F7F7F">Yingyan Li,</font></a>
-      <font color="#7F7F7F">Yuran Yang,</font></a>
-      <font color="#7F7F7F">Yuanyong Ning,</font></a>
-      <a href="https://lue.fan/" target="_blank"><font color="#7F7F7F">Lue Fan,</font></a>
-      <a href="https://zhaoxiangzhang.net/" target="_blank"><font color="#7F7F7F">Zhaoxiang Zhang</font></a>
-      <a href="https://jrpeng.github.io/" target="_blank"><font color="#7F7F7F">Junran Peng,</font></a>
-
-      <br>
-      [<a href="https://arxiv.org/abs/2506.18904" target="_blank">Paper (NeurIPS 2025)</a>]
-      [<a href="https://github.com/Linketic/TC-Light" target="_blank">Code</a>]
-      [<a href="https://dekuliutesla.github.io/tclight/" target="_blank">Project Page</a>]
-      </small>
-
-    </td>
-  </tr>
-
-  <tr>
-    <td width="25%">
-      <img style="width: 100%; max-height: 150px; object-fit: cover;" src="./figures/projects/wote.png">
-    </td>
-    <td>
-      <strong>End-to-End Driving with Online Trajectory Evaluation via BEV World Model</strong>
-
-      <br><small>
-      <a href="https://scholar.google.com/citations?hl=en&user=drB75dwAAAAJ" target="_blank"><font color="#7F7F7F">Yingyan Li,</font></a>
-      <a href="https://robertwyq.github.io/" target="_blank"><font color="#7F7F7F">Yuqi Wang,</font></a>
-      <strong>Yang Liu</strong>,
-      <a href="https://jiaweihe.com/" target="_blank"><font color="#7F7F7F">Jiawei He,</font></a>
-      <a href="https://lue.fan/" target="_blank"><font color="#7F7F7F">Lue Fan,</font></a>
-      <a href="https://zhaoxiangzhang.net/" target="_blank"><font color="#7F7F7F">Zhaoxiang Zhang</font></a>
-
-      <br>
-      [<a href="https://arxiv.org/abs/2506.18904" target="_blank">Paper (ICCV 2025)</a>]
-      [<a href="https://github.com/liyingyanUCAS/WoTE" target="_blank">Code</a>]
-      </small>
-
-    </td>
-  </tr>
-
-  <tr>
-    <td width="25%">
-      <img style="width: 100%; max-height: 150px; object-fit: cover;" src="./figures/projects/citygaussianv2.png">
-    </td>
-    <td>
-      <strong>CityGaussianV2: Efficient and Geometrically Accurate Reconstruction for Large-Scale Scenes</strong>
-
-      <br><small>
-      <strong>Yang Liu</strong>,
-      <a href="https://scholar.google.com/citations?hl=en&user=6iZ7VJYAAAAJ" target="_blank"><font color="#7F7F7F">Chuanchen Luo,</font></a>
-      <font color="#7F7F7F">Zhongkai Mao,</font></a>
-      <a href="https://jrpeng.github.io/" target="_blank"><font color="#7F7F7F">Junran Peng,</font></a>
-      <a href="https://zhaoxiangzhang.net/" target="_blank"><font color="#7F7F7F">Zhaoxiang Zhang</font></a>
-
-      <br>
-      [<a href="https://arxiv.org/pdf/2404.01133" target="_blank">Paper (ICLR 2025)</a>]
-      [<a href="https://github.com/DekuLiuTesla/CityGaussian" target="_blank">Code</a>]
-      [<a href="https://dekuliutesla.github.io/CityGaussianV2/" target="_blank">Project Page</a>]
-      </small>
-
-    </td>
-  </tr>
-  
-  <tr>
-    <td width="25%">
-      <img style="width: 100%; max-height: 150px; object-fit: cover;" src="./figures/projects/citygaussian.png">
-    </td>
-    <td>
-      <strong>CityGaussian: Real-time High-quality Large-Scale Scene Rendering with Gaussians</strong>
-
-      <br><small>
-      <strong>Yang Liu</strong>,
-      <font color="#7F7F7F">He Guan,</font></a>
-      <a href="https://scholar.google.com/citations?hl=en&user=6iZ7VJYAAAAJ" target="_blank"><font color="#7F7F7F">Chuanchen Luo,</font></a>
-      <a href="https://scholar.google.com/citations?hl=en&user=6ZzmkHEAAAAJ" target="_blank"><font color="#7F7F7F">Lue Fan,</font></a>
-      <a href="https://scholar.google.com.hk/citations?user=yAWtq6QAAAAJ&hl=en&oi=ao" target="_blank"><font color="#7F7F7F">Naiyan Wang,</font></a>
-      <a href="https://jrpeng.github.io/" target="_blank"><font color="#7F7F7F">Junran Peng,</font></a>
-      <a href="https://zhaoxiangzhang.net/" target="_blank"><font color="#7F7F7F">Zhaoxiang Zhang</font></a>
-
-      <br>
-      [<a href="https://arxiv.org/pdf/2404.01133" target="_blank">Paper (ECCV 2024)</a>]
-      [<a href="https://github.com/DekuLiuTesla/CityGaussian" target="_blank">Code</a>]
-      [<a href="https://dekuliutesla.github.io/citygs/" target="_blank">Project Page</a>]
-      </small>
-
-    </td>
-  </tr>
-
-  <tr>
-    <td width="25%">
-      <img style="width: 100%; max-height: 150px; object-fit: cover;" src="./figures/projects/fsf.png">
-    </td>
-    <td>
-      <strong>Fully Sparse Fusion for 3D Object Detection</strong>
-
-      <br><small>
-      <a href="https://scholar.google.com.hk/citations?hl=en&user=drB75dwAAAAJ" target="_blank"><font color="#7F7F7F">Yingyan Li,</font></a>
-      <a href="https://scholar.google.com/citations?hl=en&user=6ZzmkHEAAAAJ" target="_blank"><font color="#7F7F7F">Lue Fan,</font></a>
-      <strong>Yang Liu</strong>,
-      <a href="https://scholar.google.com.hk/citations?hl=en&user=zXqeKPgAAAAJ" target="_blank"><font color="#7F7F7F">Zehao Huang,</font></a>
-      <a href="https://scholar.google.com.hk/citations?hl=en&user=iLOoUqIAAAAJ" target="_blank"><font color="#7F7F7F">Yuntao Chen,</font></a>
-      <a href="https://scholar.google.com.hk/citations?user=yAWtq6QAAAAJ&hl=en&oi=ao" target="_blank"><font color="#7F7F7F">Naiyan Wang,</font></a>
-      <a href="https://zhaoxiangzhang.net/" target="_blank"><font color="#7F7F7F">Zhaoxiang Zhang</font></a>
-
-      <br>
-      [<a href="https://proceedings.neurips.cc/paper_files/paper/2023/file/a8f7f12b29d9b8c227785f6b529f63b7-Paper-Conference.pdf" target="_blank">Paper (TPAMI)</a>]
-      [<a href="https://github.com/BraveGroup/FullySparseFusion" target="_blank">Code</a>]
-      </small>
-
-    </td>
-  </tr>
-
-  <tr>
-    <td width="25%">
-      <img style="width: 100%; max-height: 150px; object-fit: cover;" src="./figures/projects/echofusion.png">
-    </td>
-    <td>
-      <strong>Echoes Beyond Points: Unleashing the Power of Raw Radar Data in Multi-modality Fusion</strong>
-
-      <br><small>
-      <strong>Yang Liu</strong>,
-      <a href="https://scholar.google.com.hk/citations?hl=en&user=GKGSZUoAAAAJ" target="_blank"><font color="#7F7F7F">Feng Wang,</font></a>
-      <a href="https://scholar.google.com.hk/citations?user=yAWtq6QAAAAJ&hl=en&oi=ao" target="_blank"><font color="#7F7F7F">Naiyan Wang,</font></a>
-      <a href="https://zhaoxiangzhang.net/" target="_blank"><font color="#7F7F7F">Zhaoxiang Zhang</font></a>
-
-      <br>
-      [<a href="https://proceedings.neurips.cc/paper_files/paper/2023/file/a8f7f12b29d9b8c227785f6b529f63b7-Paper-Conference.pdf" target="_blank">Paper (NeurIPS 2023)</a>]
-      [<a href="https://github.com/tusen-ai/EchoFusion" target="_blank">Code</a>]
-      </small>
-
-    </td>
-  </tr>
-
-  </tr>
-
-</tbody>
-</table>
-<!-- === Publication Ends === -->
-
-
-<!-- === Experiences Starts === -->
-<br>
-<h2>Experiences</h2>
-<ul class="experiences-table" style="font-size: 12pt; text-align: justify;">
-<table>
-<tbody>
-  <tr>
-    <td width="30%">
-      <code>10/2025 - 09/2026</code>
-    </td>
-    <td>
-      Research intern at <a href="https://hunyuan.tencent.com/" target="_blank">Tencent Hunyuan</a>
-      under the supervision of
-      <a href="https://scholar.google.com.hk/citations?hl=en&user=qqaaa70AAAAJ" target="_blank">Zhenwei Wang</a> and
-      <a href="https://scholar.google.com.hk/citations?hl=en&user=HjpeWKcAAAAJ" target="_blank">Tengfei Wang</a>.
-    </td>
-  </tr>
-  <tr>
-    <td width="30%">
-      <code>03/2023 - 01/2024</code>
-    </td>
-    <td>
-      Research intern at <a href="https://www.tusimple.com/" target="_blank">TuSimple</a>
-      under the supervision of
-      <a href="https://scholar.google.com.hk/citations?hl=en&user=GKGSZUoAAAAJ" target="_blank">Feng Wang</a> and
-      <a href="https://scholar.google.com.hk/citations?hl=en&user=yAWtq6QAAAAJ" target="_blank">Naiyan Wang</a>.
-    </td>
-  </tr>
-</tbody>
-</table>
-</ul>
-<!-- === Experiences Ends === -->
-
-
-<!-- === Academic Service Starts === -->
-<br>
-<h2>Academic Service</h2>
-<p style="font-size: 12pt; text-align: justify;">
-  <strong>Conference Reviewer</strong>:
-  <ul>
-    <li> IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>), 2026 </li>
-    <li> International Conference on Learning Representations (<strong>ICLR</strong>), 2025, 2026 </li>
-    <li> Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>), 2025 </li>
-    <li> International Conference on Computer Vision (<strong>ICCV</strong>), 2025 </li>
-    <li> ACM SIGGRAPH Conference and Exhibition on Computer Graphics and Interactive Techniques in Asia (<strong>SIGGRAPH Asia</strong>), 2025, 2026 </li>
-    
+    </div>
+    <div class="portrait"><canvas aria-hidden="true"></canvas><img src="figures/me.jpg" alt="Yang Liu"></div>
+    <div class="metrics">
+      <a href="https://scholar.google.com/citations?user=atD1_iMAAAAJ&amp;hl=en" id="citations">
+        <strong>1,182</strong> Scholar citations
+        <time datetime="2026-12-30">30 Dec 2026</time>
+      </a>
+      <a href="https://github.com/DekuLiuTesla" id="stars" title="Total stars across repositories pinned on my GitHub profile">
+        <strong>5,041</strong> Pinned repo stars
+        <time datetime="2026-12-30">30 Dec 2026</time>
+      </a>
+    </div>
+  </section>
+  <section id="research">
+    <h2>Selected Research</h2>
+    <div class="gallery">
+      <article>
+        <video controls muted playsinline preload="none" poster="media/delta-teaser.jpg" src="media/delta.mp4" aria-label="Delta3R official teaser" data-duration="1:00"></video>
+        <h3><a href="https://dekuliutesla.github.io/delta3r.github.io/">Delta3R <span aria-hidden="true">↗</span></a></h3>
+        <p>Delta3R reconstructs a scene as video arrives, updating a fixed-size memory with each new frame.</p>
+        <a class="more" href="#delta3r-paper">Paper &amp; resources ↓</a>
+      </article>
+      <article>
+        <video controls muted playsinline preload="none" poster="media/world-promo.jpg" src="media/world.mp4" aria-label="HunyuanWorld 2.0 official promotional video" data-duration="1:04"></video>
+        <h3><a href="https://3d-models.hunyuan.tencent.com/world/">HunyuanWorld 2.0 <span aria-hidden="true">↗</span></a></h3>
+        <p>HunyuanWorld turns text, images or video into 3D worlds that users can explore and simulate.</p>
+        <a class="more" href="#hyworld2-paper">Paper &amp; resources ↓</a>
+      </article>
+      <article>
+        <video controls muted playsinline preload="none" poster="media/tc-light.jpg" src="media/tc-light.mp4" aria-label="TC-Light video relighting comparisons" data-duration="0:43"></video>
+        <h3><a href="https://dekuliutesla.github.io/tclight/">TC-Light <span aria-hidden="true">↗</span></a></h3>
+        <p>TC-Light uses text prompts to change the lighting in a video while keeping the scene’s appearance consistent across frames.</p>
+        <a class="more" href="#tc-light-paper">Paper &amp; resources ↓</a>
+      </article>
+      <article>
+        <video controls muted playsinline preload="none" class="city-tour" poster="media/city-first.jpg" src="media/city.mp4" aria-label="Full CityGaussian MatrixCity flythrough" data-duration="1:36"></video>
+        <h3><a href="https://dekuliutesla.github.io/citygs/">CityGaussian <span aria-hidden="true">↗</span></a></h3>
+        <p>CityGaussian trains city blocks in parallel and selects the level of detail at render time for real-time flythroughs.</p>
+        <a class="more" href="#citygaussian-paper">Paper &amp; resources ↓</a>
+      </article>
+    </div>
+  </section>
+  <section id="news">
+    <h2>Recent Updates</h2>
+    <ul>
+      <li>
+        <span class="date">Dec 2026</span>
+        <div>We open-sourced <a href="https://dekuliutesla.github.io/delta3r.github.io/">Delta3R</a> and <a href="https://wang-pengfei.github.io/WorldMirror3_page/">WorldMirror 3</a> for large-scale 3D reconstruction.</div>
+      </li>
+      <li>
+        <span class="date">Apr 2026</span>
+        <div>We open-sourced <a href="https://3d-models.hunyuan.tencent.com/world/?currentTab=HYWorld-2.0&amp;lang=en">HunyuanWorld 2.0</a> for 3D world generation.</div>
+      </li>
+      <li><span class="date">Dec 2025</span><div>Received the Best Poster award at the UCAS Academic Forum.</div></li>
+      <li><span class="date">11/2025</span><div>Received the China National Scholarship.</div></li>
     </ul>
-  <strong>Journal Reviewer</strong>:
-  <ul>
-  <li> IEEE Transactions on Pattern Analysis and Machine Intelligence (<strong>TPAMI</strong>) </li>
-  <li> Transactions on Visualization and Computer Graphics (<strong>TVCG</strong>) </li>
-  <li> IEEE Transactions on Circuits and Systems for Video Technology (<strong>TCSVT</strong>) </li>
-  </ul>
-</p>
-<!-- === Academic Service Ends === -->  
-
-
-<!-- === Awards Starts === -->
-<br>
-<h2>Awards</h2>
-<ul style="font-size: 12pt; text-align: justify;">
-<table>
-<tbody>
-  <tr>
-    <td width="15%">
-      <code>12/2025</code>
-    </td>
-    <td>
-      Best Poster of Academic Forum of UCAS (2025)
-    </td>
-  </tr>
-  <tr>
-    <td width="15%">
-      <code>11/2025</code>
-    </td>
-    <td>
-      China National Scholarship for Ph.D. (top 0.2%)
-    </td>
-  </tr>
-  <tr>
-    <td width="15%">
-      <code>04/2025</code>
-    </td>
-    <td>
-      Fastforward Poster of <a href="http://china3dv.csig.org.cn/2025/" target="_blank">China3DV 2025</a> (20/95)
-    </td>
-  </tr>
-
-  <tr>
-    <td width="15%">
-      <code>04/2022</code>
-    </td>
-    <td>
-      Sichuan Outstanding Graduates (top 0.5%)
-    </td>
-  </tr>
-
-  <tr>
-    <td width="15%">
-      <code>12/2021</code>
-    </td>
-    <td>
-      China National Scholarship for Undergraduate (top 0.2%)
-    </td>
-  </tr>
-
-  <tr>
-    <td width="15%">
-      <code>12/2021</code>
-    </td>
-    <td>
-      Gratitude to Modern Chinese Scientists Scholarship (only 12 students granted)
-    </td>
-  </tr>
-
-  <tr>
-    <td width="15%">
-      <code>12/2021</code>
-    </td>
-    <td>
-      Most Influential Student of Yingcai Honors College (top 0.2% of all grades)
-    </td>
-  </tr>
-
-  <tr>
-    <td width="15%">
-      <code>12/2021</code>
-    </td>
-    <td>
-      Person of the Year of School of Information and Communication Engineering  (top 0.2% of all grades)
-    </td>
-  </tr>
-
-  <tr>
-    <td width="15%">
-      <code>12/2020</code>
-    </td>
-    <td>
-      China National Encouragement Scholarship
-    </td>
-  </tr>
-
-  <tr>
-    <td width="15%">
-      <code>12/2019</code>
-    </td>
-    <td>
-      China National Scholarship for Undergraduate (top 0.2%)
-    </td>
-  </tr>
-
-  <tr>
-    <td width="15%">
-      <code>10/2018</code>
-    </td>
-    <td>
-      Champion of "Electronic Cup" Debate Tournament
-    </td>
-  </tr>
-
-  <tr>
-    <td width="15%">
-      <code>12/2017</code>
-    </td>
-    <td>
-      First Price in National Olympiad in Physics in Hunan Province
-    </td>
-  </tr>
-
-</tbody>
-</table>
-</ul>
-<!-- === Awards Ends === -->
-
-
-</td>
-</tr>
-</tbody>
-</table>
-<!-- === Homepage Ends === -->
-
-
-<!-- Visitor Traffic -->
-<script type='text/javascript' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=0&t=tt&d=ZoDwnZl26icJVfh0W6PRaWJC8UIjGa9CyHu2YaqgaRI&co=ffffff&ct=ffffff&cmo=ffffff&cmn=ffffff'></script>
-
-
+    <details><summary>Earlier updates</summary><ul>
+      <li><span class="date">09/2025</span><div><a href="https://dekuliutesla.github.io/tclight/">TC-Light</a> was accepted by <strong>NeurIPS 2025</strong>.</div></li>
+      <li><span class="date">06/2025</span><div><a href="https://github.com/liyingyanUCAS/WoTE">WoTE</a> was accepted by <strong>ICCV 2025</strong>.</div></li>
+      <li><span class="date">01/2025</span><div><a href="https://dekuliutesla.github.io/CityGaussianV2/">CityGaussianV2</a> was accepted by <strong>ICLR 2025</strong>.</div></li>
+      <li><span class="date">06/2024</span><div><a href="https://dekuliutesla.github.io/citygs/">CityGaussian</a> was accepted by <strong>ECCV 2024</strong>.</div></li>
+      <li><span class="date">04/2024</span><div><a href="https://github.com/BraveGroup/FullySparseFusion">Fully Sparse Fusion</a> was accepted by <strong>TPAMI</strong>.</div></li>
+      <li><span class="date">09/2023</span><div><a href="https://github.com/tusen-ai/EchoFusion">EchoFusion</a> was accepted by <strong>NeurIPS 2023</strong>.</div></li>
+    </ul></details>
+  </section>
+  <section id="publications">
+    <h2>Publications</h2>
+    <div class="filters" hidden role="group" aria-label="Filter publications">
+      <button data-topic="all" aria-pressed="true">All</button>
+      <button data-topic="geometry">3D Reconstruction &amp; NVS</button>
+      <button data-topic="worlds">World Models &amp; Rendering</button>
+      <button data-topic="driving">Autonomous Driving</button>
+    </div>
+    <article class="paper" data-topic="geometry" id="delta3r-paper">
+      <a class="preview" href="media/delta.mp4" data-name="Delta3R" aria-label="Play Delta3R — Streaming reconstruction with fixed-size memory">
+        <img loading="lazy" src="media/delta-cover.jpg" alt="Streaming reconstruction with fixed-size memory"><small>1:00</small>
+      </a>
+      <div>
+        <h3><a href="https://arxiv.org/abs/2612.31363">Delta3R: Delta Memory for Streaming 3D Reconstruction</a></h3>
+        <p class="authors"><strong><a href="https://scholar.google.com/citations?user=atD1_iMAAAAJ">Yang Liu</a><sup>*</sup></strong>, <a href="https://zhenwwang.github.io/">Zhenwei Wang</a><sup>*</sup>, <a href="https://yijiaguo02.github.io/yijiaguo.github.io/">Yijia Guo</a>, <a href="https://scholar.google.com/citations?user=zAAYwRYAAAAJ">Pengfei Wang</a>, <a href="https://ewrfcas.github.io/">Chenjie Cao</a>, Junta Wu, Penghao Zhao, Jinhao Zhang, <a href="https://jrpeng.github.io/">Junran Peng</a>, <a href="https://tengfei-wang.github.io/">Tengfei Wang</a>, Chunchao Guo, <a href="https://zhaoxiangzhang.net/">Zhaoxiang Zhang</a> · * Equal contribution</p>
+        <p>A fixed-size memory carries geometric information from earlier frames beyond the local attention window.</p>
+        <div class="resources"><strong>arXiv 2026</strong> <a href="https://arxiv.org/abs/2612.31363">Paper</a> <a href="https://github.com/Wang-pengfei/WorldMirror-3">Code</a> <a href="https://dekuliutesla.github.io/delta3r.github.io/">Project</a> <a href="https://huggingface.co/TeslaYang123/Delta3R">Models</a> <a href="./figures/projects/delta3r.png">Original figure</a></div>
+      </div>
+    </article>
+    <article class="paper" data-topic="geometry" id="worldmirror3-paper">
+      <a class="preview" href="media/mirror.mp4" data-name="WorldMirror 3" aria-label="Play WorldMirror 3 — Feed-forward reconstruction across multiple views">
+        <img loading="lazy" src="media/mirror-cover.jpg" alt="Feed-forward reconstruction across multiple views"><small>1:48</small>
+      </a>
+      <div>
+        <h3><a href="https://arxiv.org/abs/2612.30758">WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention</a></h3>
+        <p class="authors"><a href="https://scholar.google.com/citations?user=zAAYwRYAAAAJ">Pengfei Wang</a><sup>*</sup>, <a href="https://zhenwwang.github.io/">Zhenwei Wang</a><sup>*</sup>, <a href="https://yijiaguo02.github.io/yijiaguo.github.io/">Yijia Guo</a><sup>*</sup>, <strong><a href="https://scholar.google.com/citations?user=atD1_iMAAAAJ">Yang Liu</a><sup>*</sup></strong>, <a href="https://ritianyu.github.io/">Hao Yu</a>, Junta Wu, Penghao Zhao, Jinhao Zhang, <a href="https://tengfei-wang.github.io/">Tengfei Wang</a>, <a href="https://web.comp.polyu.edu.hk/cslzhang/">Lei Zhang</a>, Chunchao Guo · * Equal contribution</p>
+        <p>Geometry-aware sparse attention connects features across views using predicted camera poses and depth.</p>
+        <div class="resources"><strong>arXiv 2026</strong> <a href="https://arxiv.org/abs/2612.30758">Paper</a> <a href="https://github.com/Wang-pengfei/WorldMirror-3">Code</a> <a href="https://wang-pengfei.github.io/WorldMirror3_page/">Project</a> <a href="https://huggingface.co/wangpengfeiatpolyu/WorldMirror-3">Models</a> <a href="./figures/projects/worldmirror3.png">Original figure</a></div>
+      </div>
+    </article>
+    <article class="paper" data-topic="worlds" id="hyworld2-paper">
+      <a class="preview" href="media/world.mp4" data-name="HunyuanWorld 2.0" aria-label="Play HunyuanWorld 2.0 — Generating and exploring interactive 3D worlds">
+        <img loading="lazy" src="media/world-cover.jpg" alt="Generating and exploring interactive 3D worlds"><small>1:04</small>
+      </a>
+      <div>
+        <h3><a href="https://arxiv.org/abs/2604.14268">HY-World 2.0: A Multi-Modal World Model for Reconstructing, Generating, and Simulating 3D Worlds</a></h3>
+        <p class="authors"><strong>Core contributor</strong> · HY-World team</p>
+        <p>The system combines panoramic generation, multi-view reconstruction and interactive simulation.</p>
+        <div class="resources"><strong>arXiv 2026</strong> <a href="https://arxiv.org/abs/2604.14268">Paper</a> <a href="https://github.com/Tencent-Hunyuan/HY-World-2.0">Code</a> <a href="https://3d-models.hunyuan.tencent.com/world/">Project</a> <a href="https://huggingface.co/tencent/HY-World-2.0">Models</a> <a href="./figures/projects/hyworld-2.0.png">Original figure</a></div>
+      </div>
+    </article>
+    <article class="paper" data-topic="geometry" id="vggt-x-paper">
+      <a class="preview" href="figures/projects/vggt_x.png" data-name="VGGT-X" aria-label="Enlarge VGGT-X — Camera poses, memory use and novel view synthesis quality">
+        <img loading="lazy" src="media/vggtx-thumb.jpg" alt="Camera poses, memory use and novel view synthesis quality">
+      </a>
+      <div>
+        <h3><a href="https://arxiv.org/abs/2509.25191">VGGT-X: When VGGT Meets Dense Novel View Synthesis</a></h3>
+        <p class="authors"><strong><a href="https://scholar.google.com/citations?user=atD1_iMAAAAJ">Yang Liu</a></strong>, <a href="https://luckydc.github.io/">Chuanchen Luo</a>, Zimo Tang, <a href="https://jrpeng.github.io/">Junran Peng</a>, <a href="https://zhaoxiangzhang.net/">Zhaoxiang Zhang</a></p>
+        <p>VGGT-X combines camera pose estimation with Gaussian splatting to synthesize new views from dense image collections.</p>
+        <div class="resources"><strong>arXiv 2025</strong> <a href="https://arxiv.org/abs/2509.25191">Paper</a> <a href="https://github.com/Linketic/VGGT-X">Code</a> <a href="https://dekuliutesla.github.io/vggt-x.github.io/">Project</a> <a href="./figures/projects/vggt_x.png">Original figure</a></div>
+      </div>
+    </article>
+    <article class="paper" data-topic="worlds" id="tc-light-paper">
+      <a class="preview" href="media/tc-light.mp4" data-name="TC-Light" aria-label="Play TC-Light — Original videos and relighting results under different prompts">
+        <img loading="lazy" src="media/tc-light.jpg" alt="Original videos and relighting results under different prompts"><small>0:43</small>
+      </a>
+      <div>
+        <h3><a href="https://arxiv.org/abs/2506.18904">TC-Light: Temporally Coherent Generative Rendering for Realistic World Transfer</a></h3>
+        <p class="authors"><strong><a href="https://scholar.google.com/citations?user=atD1_iMAAAAJ">Yang Liu</a></strong>, <a href="https://luckydc.github.io/">Chuanchen Luo</a>, Zimo Tang, <a href="https://scholar.google.com/citations?user=drB75dwAAAAJ">Yingyan Li</a>, Yuran Yang, Yuanyong Ning, <a href="https://lue.fan/">Lue Fan</a>, <a href="https://zhaoxiangzhang.net/">Zhaoxiang Zhang</a>, <a href="https://jrpeng.github.io/">Junran Peng</a></p>
+        <p>TC-Light edits lighting across a video while keeping textures and illumination consistent from frame to frame.</p>
+        <div class="resources"><strong>NeurIPS 2025</strong> <a href="https://arxiv.org/abs/2506.18904">Paper</a> <a href="https://github.com/Linketic/TC-Light">Code</a> <a href="https://dekuliutesla.github.io/tclight/">Project</a> <a href="./figures/projects/tclight.png">Original figure</a></div>
+      </div>
+    </article>
+    <article class="paper" data-topic="driving" id="wote-paper">
+      <a class="preview driving-cover" href="media/wote-results.png" data-name="WoTE" aria-label="Enlarge WoTE — Predicted trajectories for collision prevention and off-road avoidance" data-caption="Predicted trajectories for collision prevention and off-road avoidance">
+        <img loading="lazy" src="media/wote-cover.jpg" alt="A pedestrian crossing an intersection in the WoTE collision prevention example">
+        <span aria-hidden="true">WoTE</span>
+      </a>
+      <div>
+        <h3><a href="https://arxiv.org/abs/2504.01941">End-to-End Driving with Online Trajectory Evaluation via BEV World Model</a></h3>
+        <p class="authors"><a href="https://scholar.google.com/citations?user=drB75dwAAAAJ">Yingyan Li</a>, <a href="https://robertwyq.github.io/">Yuqi Wang</a>, <strong><a href="https://scholar.google.com/citations?user=atD1_iMAAAAJ">Yang Liu</a></strong>, <a href="https://jiaweihe.com/">Jiawei He</a>, <a href="https://lue.fan/">Lue Fan</a>, <a href="https://zhaoxiangzhang.net/">Zhaoxiang Zhang</a></p>
+        <p>An online evaluator uses a bird’s-eye view world model to compare candidate driving trajectories.</p>
+        <div class="resources"><strong>ICCV 2025</strong> <a href="https://arxiv.org/abs/2504.01941">Paper</a> <a href="https://github.com/liyingyanUCAS/WoTE">Code</a> <a href="./figures/projects/wote.png">Original figure</a></div>
+      </div>
+    </article>
+    <article class="paper" data-topic="geometry" id="citygaussianv2-paper">
+      <a class="preview" href="media/cityv2.mp4" data-name="CityGaussianV2" aria-label="Play CityGaussianV2 — CityGaussianV2 rendering (left) and extracted mesh (right) along the same flight path">
+        <img loading="lazy" src="media/cityv2-cover.jpg" alt="CityGaussianV2 rendering (left) and extracted mesh (right) along the same flight path"><small>0:16</small>
+      </a>
+      <div>
+        <h3><a href="https://arxiv.org/abs/2411.00771">CityGaussianV2: Efficient and Geometrically Accurate Reconstruction for Large-Scale Scenes</a></h3>
+        <p class="authors"><strong><a href="https://scholar.google.com/citations?user=atD1_iMAAAAJ">Yang Liu</a></strong>, <a href="https://luckydc.github.io/">Chuanchen Luo</a>, Zhongkai Mao, <a href="https://jrpeng.github.io/">Junran Peng</a>, <a href="https://zhaoxiangzhang.net/">Zhaoxiang Zhang</a></p>
+        <p>CityGaussianV2 recovers detailed surface geometry and renders novel views of large scenes from RGB images.</p>
+        <div class="resources"><strong>ICLR 2025</strong> <a href="https://arxiv.org/abs/2411.00771">Paper</a> <a href="https://github.com/Linketic/CityGaussian">Code</a> <a href="https://dekuliutesla.github.io/CityGaussianV2/">Project</a> <a href="./figures/projects/citygaussianv2.png">Original figure</a></div>
+      </div>
+    </article>
+    <article class="paper" data-topic="geometry" id="citygaussian-paper">
+      <a class="preview" href="media/city.mp4" data-name="CityGaussian" aria-label="Play CityGaussian — A full flight through MatrixCity rendered with Gaussian splatting">
+        <img loading="lazy" src="media/city-first.jpg" alt="A full flight through MatrixCity rendered with Gaussian splatting"><small>1:36</small>
+      </a>
+      <div>
+        <h3><a href="https://arxiv.org/abs/2404.01133">CityGaussian: Real-time High-quality Large-Scale Scene Rendering with Gaussians</a></h3>
+        <p class="authors"><strong><a href="https://scholar.google.com/citations?user=atD1_iMAAAAJ">Yang Liu</a></strong>, He Guan, <a href="https://luckydc.github.io/">Chuanchen Luo</a>, <a href="https://lue.fan/">Lue Fan</a>, <a href="https://scholar.google.com/citations?user=yAWtq6QAAAAJ">Naiyan Wang</a>, <a href="https://jrpeng.github.io/">Junran Peng</a>, <a href="https://zhaoxiangzhang.net/">Zhaoxiang Zhang</a></p>
+        <p>Block-wise training and level-of-detail selection make large-scale Gaussian splatting practical for city scenes.</p>
+        <div class="resources"><strong>ECCV 2024</strong> <a href="https://arxiv.org/abs/2404.01133">Paper</a> <a href="https://github.com/Linketic/CityGaussian">Code</a> <a href="https://dekuliutesla.github.io/citygs/">Project</a> <a href="media/city-speed.mp4" data-name="CityGaussian" data-caption="Rendering speed without (left) and with (right) level-of-detail selection">Speed comparison</a> <a href="./figures/projects/citygaussian.png">Original figure</a></div>
+      </div>
+    </article>
+    <article class="paper" data-topic="driving" id="fully-sparse-fusion-paper">
+      <a class="preview driving-cover" href="media/fsf-results.png" data-name="Fully Sparse Fusion" aria-label="Enlarge Fully Sparse Fusion — FSD and FSF detections for partially occluded vehicles" data-caption="FSD and FSF detections for partially occluded vehicles">
+        <img loading="lazy" src="media/fsf-cover.jpg" alt="Vehicles partly obscured by a wet windshield in the FSF evaluation">
+        <span aria-hidden="true">Fully Sparse Fusion</span>
+      </a>
+      <div>
+        <h3><a href="https://doi.org/10.1109/TPAMI.2024.3392303">Fully Sparse Fusion for 3D Object Detection</a></h3>
+        <p class="authors"><a href="https://scholar.google.com/citations?user=drB75dwAAAAJ">Yingyan Li</a>, <a href="https://lue.fan/">Lue Fan</a>, <strong><a href="https://scholar.google.com/citations?user=atD1_iMAAAAJ">Yang Liu</a></strong>, <a href="https://scholar.google.com/citations?user=zXqeKPgAAAAJ">Zehao Huang</a>, <a href="https://scholar.google.com/citations?user=iLOoUqIAAAAJ">Yuntao Chen</a>, <a href="https://scholar.google.com/citations?user=yAWtq6QAAAAJ">Naiyan Wang</a>, <a href="https://zhaoxiangzhang.net/">Zhaoxiang Zhang</a></p>
+        <p>Sparse representations combine camera and LiDAR features for 3D object detection.</p>
+        <div class="resources"><strong>TPAMI 2024</strong> <a href="https://doi.org/10.1109/TPAMI.2024.3392303">Paper</a> <a href="https://github.com/BraveGroup/FullySparseFusion">Code</a> <a href="./figures/projects/fsf.png">Original figure</a></div>
+      </div>
+    </article>
+    <article class="paper" data-topic="driving" id="echofusion-paper">
+      <a class="preview driving-cover" href="media/echofusion-results.png" data-name="EchoFusion" aria-label="Enlarge EchoFusion — Radar and camera fusion with predictions in green and ground truth in pink" data-caption="Radar and camera fusion with predictions in green and ground truth in pink">
+        <img loading="lazy" src="media/echofusion-cover.jpg" alt="Radar and LiDAR points projected onto a road scene">
+        <span aria-hidden="true">EchoFusion</span>
+      </a>
+      <div>
+        <h3><a href="https://proceedings.neurips.cc/paper_files/paper/2023/file/a8f7f12b29d9b8c227785f6b529f63b7-Paper-Conference.pdf">Echoes Beyond Points: Unleashing the Power of Raw Radar Data in Multi-modality Fusion</a></h3>
+        <p class="authors"><strong><a href="https://scholar.google.com/citations?user=atD1_iMAAAAJ">Yang Liu</a></strong>, <a href="https://scholar.google.com/citations?user=GKGSZUoAAAAJ">Feng Wang</a>, <a href="https://scholar.google.com/citations?user=yAWtq6QAAAAJ">Naiyan Wang</a>, <a href="https://zhaoxiangzhang.net/">Zhaoxiang Zhang</a></p>
+        <p>EchoFusion uses raw radar signals alongside camera images to detect objects in 3D.</p>
+        <div class="resources"><strong>NeurIPS 2023</strong> <a href="https://proceedings.neurips.cc/paper_files/paper/2023/file/a8f7f12b29d9b8c227785f6b529f63b7-Paper-Conference.pdf">Paper</a> <a href="https://github.com/tusen-ai/EchoFusion">Code</a> <a href="./figures/projects/echofusion.png">Original figure</a></div>
+      </div>
+    </article>
+  </section>
+  <section id="experience">
+    <h2>Experience &amp; Education</h2>
+    <ul>
+      <li><span class="date">10/2025 – 09/2026</span><div>Research Intern (<strong>Project Up · 青云计划</strong>) at <a href="https://hunyuan.tencent.com/">Tencent Hunyuan</a> under the supervision of <a href="https://scholar.google.com.hk/citations?hl=en&user=qqaaa70AAAAJ">Zhenwei Wang</a> and <a href="https://scholar.google.com.hk/citations?hl=en&user=HjpeWKcAAAAJ">Tengfei Wang</a>.</div></li>
+      <li><span class="date">03/2023 – 01/2024</span><div>Research Intern at <a href="https://www.tusimple.com/">TuSimple</a> under the supervision of <a href="https://scholar.google.com.hk/citations?hl=en&user=GKGSZUoAAAAJ">Feng Wang</a> and <a href="https://scholar.google.com.hk/citations?hl=en&user=yAWtq6QAAAAJ">Naiyan Wang</a>.</div></li>
+      <li><span class="date">Present</span><div>Ph.D. student, <a href="http://cripac.ia.ac.cn/en/EN/volumn/home.shtml">Center for Research on Intelligent Perception and Computing</a>, State Key Laboratory of Multimodal Artificial Intelligence Systems, CASIA</div></li>
+      <li><span class="date">Jun 2022</span><div>Bachelor’s degree, <a href="https://www.yingcai.uestc.edu.cn/">Yingcai Honors College</a>, <a href="https://en.uestc.edu.cn/">University of Electronic Science and Technology of China</a></div></li>
+    </ul>
+  </section>
+  <section>
+    <h2>Honors &amp; Awards</h2>
+    <ul>
+      <li><span class="date">12/2025</span><div>Best Poster of Academic Forum of UCAS (2025)</div></li>
+      <li><span class="date">11/2025</span><div>China National Scholarship for Ph.D. (top 0.2%)</div></li>
+      <li><span class="date">04/2025</span><div>Fastforward Poster of <a href="http://china3dv.csig.org.cn/2025/">China3DV 2025</a> (20/95)</div></li>
+    </ul>
+    <details><summary>Earlier awards</summary><ul>
+      <li><span class="date">04/2022</span><div>Sichuan Outstanding Graduates (top 0.5%)</div></li>
+      <li><span class="date">12/2021</span><div>China National Scholarship for Undergraduate (top 0.2%)</div></li>
+      <li><span class="date">12/2021</span><div>Gratitude to Modern Chinese Scientists Scholarship (only 12 students granted)</div></li>
+      <li><span class="date">12/2021</span><div>Most Influential Student of Yingcai Honors College (top 0.2% of all grades)</div></li>
+      <li><span class="date">12/2021</span><div>Person of the Year of School of Information and Communication Engineering (top 0.2% of all grades)</div></li>
+      <li><span class="date">12/2020</span><div>China National Encouragement Scholarship</div></li>
+      <li><span class="date">12/2019</span><div>China National Scholarship for Undergraduate (top 0.2%)</div></li>
+      <li><span class="date">10/2018</span><div>Champion of "Electronic Cup" Debate Tournament</div></li>
+      <li><span class="date">12/2017</span><div>First Prize in National Olympiad in Physics in Hunan Province</div></li>
+    </ul></details>
+  </section>
+  <section>
+    <h2>Academic Service</h2>
+    <p><strong>Conference reviewer</strong> · CVPR 2026–2027, ICLR 2025–2027, NeurIPS 2025–2026, ICCV 2025, SIGGRAPH Asia 2025–2026, ACM MM 2026</p>
+    <p><strong>Journal reviewer</strong> · IEEE TPAMI, TVCG and TCSVT</p>
+  </section>
+</main>
+<dialog id="viewer" aria-labelledby="media-title" aria-describedby="media-caption">
+  <div class="viewer-head">
+    <h3 id="media-title"></h3>
+    <a target="_blank" rel="noopener">Open original ↗</a>
+    <form method="dialog"><button aria-label="Close preview" autofocus>×</button></form>
+  </div>
+  <div class="viewer-body"></div>
+  <p id="media-caption"></p>
+</dialog>
+<footer>© Yang Liu · December 2026 <a href="#top">Back to top ↑</a></footer>
+<script src='https://cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=0&t=tt&d=ZoDwnZl26icJVfh0W6PRaWJC8UIjGa9CyHu2YaqgaRI&co=ffffff&ct=ffffff&cmo=ffffff&cmn=ffffff'></script>
 </body>
 </html>
-

@@ -1,0 +1,18 @@
+{
+  "citations": {
+    "value": 1182,
+    "date": "2026-12-30"
+  },
+  "stars": {
+    "value": 5041,
+    "repos": [
+      "Linketic/CityGaussian",
+      "Linketic/TC-Light",
+      "Linketic/VGGT-X",
+      "Tencent-Hunyuan/HY-World-2.0",
+      "Wang-pengfei/WorldMirror-3",
+      "tusen-ai/EchoFusion"
+    ],
+    "date": "2026-12-30"
+  }
+}
